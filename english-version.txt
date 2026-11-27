@@ -1,0 +1,39 @@
+NIGHTFALL: OUTBREAK — Game Info (English)
+===========================================
+
+Title:
+Nightfall: Outbreak — First-Person Zombie Survival Shooter
+
+Category:
+Casual (Action · FPS · Zombie · Survival · 3D · Single-player · Browser · Free)
+
+TAGS:
+Casual, Action, FPS, Shooter, Zombie, Survival, Horror, Waves, Horde, Boss Fight, 3D, Low-poly, Single-player, Level-Based, Browser Game, HTML5, Free-to-Play, No Download, Desktop and Mobile, Keyboard Controls, Mouse Controls
+
+Short Description:
+Hold the quarantine line until dawn. NIGHTFALL: OUTBREAK drops you into a fog-choked quarantine zone with a VK-7 carbine, thirty rounds and a dying radio. Ten hand-built sectors escalate from a slow teaching wave to two chapter bosses — runners, armoured corpses, bloaters that detonate near fire, and a weak-point boss that only takes damage on its glowing core. Real recoil, glowing weak points, volumetric fog, blood-moon sky. Free in your browser.
+
+How to Play:
+You are on foot in a real 3D scene. Move with WASD. Turn with the arrow keys or by dragging the left mouse button. Jump with Space. Fire with the left mouse button. Aim down sights with the right mouse button. Reload with R. Call in an assist with H.
+
+The VK-7 carbine holds 30 rounds. Fire rate is 120 milliseconds per shot. Reload takes 1500 milliseconds. Hip-fire FOV is 76, aim-down-sights FOV drops to 52. Your health starts at 100. You have three lives per run.
+
+Ten sectors across two chapters. Sector one is a safe tutorial. Each sector turns a different screw: tighter arena, enemies flanking from both sides, smaller magazine that forces early reloads, more zombies per wave, faster spawns, bloaters that detonate near fire, and a boss at the end of each chapter.
+
+Zombie types:
+- Runners — fast, low health, rush you.
+- Armoured corpses — soak bullets, aim for the glowing weak point.
+- Bloaters — detonate near fire or explosions, bait them into campfires.
+- Chapter boss — only takes damage on its glowing core.
+
+Stars. Each sector has a par time and a minimum combo. Kill chain alive, finish fast, earn all three stars.
+
+Shop: three weapon finishes. Classic is free. Ember costs 200 coins (orange tint). Toxic costs 500 coins (green tint). Coins come from kills and clears.
+
+Assists: three per run. Press H to call an assist that heals you for 35. A rewarded video refills once per run.
+
+The scene: procedural blood-moon sky, volumetric fog, soft moon shadows, wet ground with reflective puddles, filmic grade with bloom, chromatic aberration, vignette and grain. Muzzle flashes, shell casings, impact sparks. All sound synthesised live in the browser: firearm transients with room reflections, guttural undead growls, driving combat score that adds layers as waves get heavier.
+
+Progress, best score, salvage and weapon finishes save between sessions.
+
+Free, no install, no account. Hold the line. See dawn.
